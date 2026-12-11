@@ -1,0 +1,12 @@
+{
+  "name": "Dj Tab",
+  "description": "Real-time low-latency audio web extension and workstation for a dj that uses the tabs on the explorer (youtube for example) ",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "display-capture"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
